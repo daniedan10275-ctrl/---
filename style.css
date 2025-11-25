@@ -1,0 +1,1251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Шапка */
+.header {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+}
+
+.nav-main ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-main a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+    padding: 8px 0;
+    position: relative;
+}
+
+.nav-main a:hover,
+.nav-main a.active {
+    color: #3498db;
+}
+
+.nav-main a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #3498db;
+    transition: width 0.3s;
+}
+
+.nav-main a:hover::after,
+.nav-main a.active::after {
+    width: 100%;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.phone {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+}
+
+/* Основной контент */
+.main-content {
+    padding: 30px 0;
+    min-height: calc(100vh - 200px);
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.page-header h1 {
+    font-size: 36px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.page-header p {
+    font-size: 18px;
+    color: #7f8c8d;
+}
+
+/* Блок реквизитов */
+.requisites-section {
+    margin-bottom: 50px;
+}
+
+.requisites-section h2 {
+    font-size: 32px;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.requisites-card {
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border: 1px solid #e0e0e0;
+}
+
+.requisites-grid {
+    display: grid;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.requisite-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+    transition: transform 0.3s;
+}
+
+.requisite-item:hover {
+    transform: translateX(5px);
+}
+
+.requisite-label {
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 16px;
+}
+
+.requisite-value {
+    font-family: 'Courier New', monospace;
+    font-weight: 500;
+    color: #34495e;
+    font-size: 16px;
+}
+
+.company-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.info-item {
+    padding: 25px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 10px;
+    border-left: 4px solid #e74c3c;
+}
+
+.info-item h3 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.info-item p {
+    color: #555;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/* Преимущества */
+.advantages-section {
+    margin-top: 50px;
+}
+
+.advantages-section h2 {
+    font-size: 32px;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.advantage-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.advantage-card:hover {
+    transform: translateY(-5px);
+}
+
+.advantage-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    color: white;
+    font-size: 30px;
+}
+
+.advantage-card h3 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.advantage-card p {
+    color: #7f8c8d;
+    line-height: 1.5;
+}
+
+/* Фильтры категорий */
+.category-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+
+.filter-btn {
+    padding: 12px 24px;
+    border: 2px solid #3498db;
+    background: white;
+    color: #3498db;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #3498db;
+    color: white;
+}
+
+/* Каталог */
+.catalog {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.category-section {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.category-title {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 3px solid #3498db;
+    font-weight: 600;
+}
+
+/* Таблицы */
+.products-table {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table-header {
+    display: grid;
+    grid-template-columns: 60px 1fr 100px 120px 120px 120px;
+    gap: 1px;
+    background: #34495e;
+    color: white;
+    font-weight: 600;
+}
+
+.table-header > div {
+    padding: 15px 10px;
+    text-align: center;
+}
+
+.table-row {
+    display: grid;
+    grid-template-columns: 60px 1fr 100px 120px 120px 120px;
+    gap: 1px;
+    background: #f8f9fa;
+    transition: background-color 0.3s;
+}
+
+.table-row:nth-child(even) {
+    background: #ffffff;
+}
+
+.table-row:hover {
+    background: #e3f2fd;
+}
+
+.table-row > div {
+    padding: 12px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.col-number {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.col-name {
+    justify-content: flex-start !important;
+    text-align: left !important;
+    font-weight: 500;
+}
+
+.photo-placeholder {
+    width: 60px;
+    height: 60px;
+    background: #ecf0f1;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #7f8c8d;
+    font-size: 20px;
+}
+
+/* Подвал */
+.footer {
+    background: #2c3e50;
+    color: white;
+    padding: 40px 0 20px;
+    margin-top: 50px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-section h3 {
+    color: #ecf0f1;
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.footer-section p {
+    color: #bdc3c7;
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #34495e;
+    color: #95a5a6;
+    font-size: 14px;
+}
+
+/* Адаптивность */
+@media (max-width: 1024px) {
+    .table-header,
+    .table-row {
+        grid-template-columns: 50px 1fr 80px 100px 100px 100px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-top {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .nav-main ul {
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+    }
+    
+    .category-filters {
+        gap: 8px;
+    }
+    
+    .filter-btn {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+    
+    .company-info {
+        grid-template-columns: 1fr;
+    }
+    
+    .advantages-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .table-header,
+    .table-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    
+    .table-header {
+        display: none;
+    }
+    
+    .table-row {
+        background: white;
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        padding: 15px;
+    }
+    
+    .table-row > div {
+        justify-content: space-between;
+        border-bottom: 1px solid #f0f0f0;
+        padding: 8px 0;
+    }
+    
+    .table-row > div::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: #2c3e50;
+    }
+    
+    .container {
+        padding: 0 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-header h1 {
+        font-size: 28px;
+    }
+    
+    .category-title {
+        font-size: 24px;
+    }
+    
+    .category-section {
+        padding: 20px 15px;
+    }
+    
+    .requisites-card {
+        padding: 20px;
+    }
+    
+    .requisite-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
+/* ... предыдущие стили остаются такими же ... */
+
+/* Таблицы */
+.products-table {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table-header {
+    display: grid;
+    grid-template-columns: 60px 1fr 100px 120px 120px 120px;
+    gap: 1px;
+    background: #34495e;
+    color: white;
+    font-weight: 600;
+}
+
+.table-header > div {
+    padding: 15px 10px;
+    text-align: center;
+}
+
+.table-row {
+    display: grid;
+    grid-template-columns: 60px 1fr 100px 120px 120px 120px;
+    gap: 1px;
+    background: #f8f9fa;
+    transition: background-color 0.3s;
+}
+
+/* Для таблиц с другим количеством колонок */
+#sheets .table-header,
+#sheets .table-row {
+    grid-template-columns: 60px 1fr 100px 120px 120px 120px;
+}
+
+#napkins .table-header,
+#napkins .table-row {
+    grid-template-columns: 60px 1fr 100px 120px 120px 120px;
+}
+
+#masks .table-header,
+#masks .table-row {
+    grid-template-columns: 60px 1fr 100px 150px 120px 150px;
+}
+
+#caps .table-header,
+#caps .table-row {
+    grid-template-columns: 60px 1fr 100px 120px 120px 120px;
+}
+
+#shoe-covers .table-header,
+#shoe-covers .table-row {
+    grid-template-columns: 60px 1fr 100px 120px 120px 200px;
+}
+
+#consumables .table-header,
+#consumables .table-row {
+    grid-template-columns: 60px 1fr 100px 120px 120px 120px;
+}
+/* Стили для страницы контактов */
+.contacts-content {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.contacts-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.contacts-card, .requisites-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.contacts-card h2, .requisites-card h2 {
+    color: #2c3e50;
+    margin-bottom: 25px;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contacts-card h2 i, .requisites-card h2 i {
+    color: #3498db;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.contact-item:hover {
+    background: #e3f2fd;
+}
+
+.contact-icon {
+    width: 50px;
+    height: 50px;
+    background: #3498db;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.contact-details h3 {
+    color: #2c3e50;
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.contact-details p {
+    color: #555;
+    margin-bottom: 2px;
+    line-height: 1.4;
+}
+
+.contact-sub {
+    color: #7f8c8d;
+    font-size: 14px;
+    font-style: italic;
+}
+
+/* Реквизиты */
+.requisites-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.requisite-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 12px 0;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.requisite-item:last-child {
+    border-bottom: none;
+}
+
+.requisite-label {
+    font-weight: 600;
+    color: #2c3e50;
+    min-width: 180px;
+    margin-right: 20px;
+}
+
+.requisite-value {
+    color: #34495e;
+    text-align: right;
+    flex: 1;
+}
+
+/* Нижняя часть контактов */
+.contacts-bottom {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.map-section, .contact-form-section {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.map-section h2, .contact-form-section h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.map-section h2 i, .contact-form-section h2 i {
+    color: #3498db;
+}
+
+.map-placeholder {
+    background: #f8f9fa;
+    border-radius: 10px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed #bdc3c7;
+}
+
+.map-content {
+    text-align: center;
+    color: #7f8c8d;
+}
+
+.map-content i {
+    font-size: 48px;
+    margin-bottom: 15px;
+    color: #95a5a6;
+}
+
+.map-content p {
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.map-btn {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 auto;
+}
+
+.map-btn:hover {
+    background: #2980b9;
+}
+
+/* Форма обратной связи */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 14px;
+}
+
+.form-group input, .form-group textarea {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+.submit-btn {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background: #219a52;
+}
+
+/* Адаптивность для контактов */
+@media (max-width: 1024px) {
+    .contacts-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .contacts-bottom {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .contacts-card, .requisites-card, .map-section, .contact-form-section {
+        padding: 20px;
+    }
+    
+    .contact-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    
+    .requisite-item {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .requisite-label {
+        min-width: auto;
+        margin-right: 0;
+    }
+    
+    .requisite-value {
+        text-align: left;
+    }
+    
+    .map-placeholder {
+        height: 200px;
+    }
+}
+/* Кнопки связи */
+.contact-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.whatsapp-btn, .phone-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.whatsapp-btn {
+    background: #25D366;
+    color: white;
+    border: 2px solid #25D366;
+}
+
+.whatsapp-btn:hover {
+    background: #128C7E;
+    border-color: #128C7E;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+}
+
+.phone-btn {
+    background: #3498db;
+    color: white;
+    border: 2px solid #3498db;
+}
+
+.phone-btn:hover {
+    background: #2980b9;
+    border-color: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+}
+
+.whatsapp-btn i, .phone-btn i {
+    font-size: 20px;
+}
+
+/* Адаптивность для кнопок */
+@media (max-width: 768px) {
+    .contact-buttons {
+        flex-direction: column;
+    }
+    
+    .whatsapp-btn, .phone-btn {
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+}
+/* Адаптация для мобильных устройств */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    /* Шапка для мобильных */
+    .header-top {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .nav-main ul {
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+    }
+    
+    .nav-main a {
+        font-size: 14px;
+        padding: 6px 0;
+    }
+    
+    .header-actions {
+        justify-content: center;
+    }
+    
+    .phone {
+        font-size: 14px;
+    }
+    
+    /* Главная страница для мобильных */
+    .page-header h1 {
+        font-size: 28px;
+    }
+    
+    .page-header p {
+        font-size: 16px;
+    }
+    
+    .requisites-card {
+        padding: 20px;
+    }
+    
+    .requisites-grid {
+        gap: 10px;
+    }
+    
+    .requisite-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+        padding: 10px 15px;
+    }
+    
+    .company-info {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .info-item {
+        padding: 20px;
+    }
+    
+    .advantages-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .advantage-card {
+        padding: 20px;
+    }
+    
+    /* Каталог для мобильных */
+    .category-filters {
+        gap: 5px;
+    }
+    
+    .filter-btn {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+    
+    .category-section {
+        padding: 20px 15px;
+    }
+    
+    .category-title {
+        font-size: 22px;
+    }
+    
+    .table-header {
+        display: none;
+    }
+    
+    .table-row {
+        grid-template-columns: 1fr;
+        background: white;
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        padding: 15px;
+        gap: 8px;
+    }
+    
+    .table-row > div {
+        justify-content: space-between;
+        border-bottom: 1px solid #f0f0f0;
+        padding: 8px 0;
+        text-align: left;
+    }
+    
+    .table-row > div:last-child {
+        border-bottom: none;
+    }
+    
+    .table-row > div::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: #2c3e50;
+        margin-right: 10px;
+        flex-shrink: 0;
+    }
+    
+    .col-number {
+        font-size: 14px;
+    }
+    
+    .col-name {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+    
+    .photo-placeholder {
+        width: 50px;
+        height: 50px;
+    }
+    
+    /* Контакты для мобильных */
+    .contacts-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .contacts-card, .requisites-card {
+        padding: 20px;
+    }
+    
+    .contact-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+        padding: 15px 10px;
+    }
+    
+    .contact-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+    
+    .contact-buttons {
+        margin-top: 20px;
+    }
+    
+    .whatsapp-btn, .phone-btn {
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+    
+    .requisites-list {
+        gap: 8px;
+    }
+    
+    .requisite-item {
+        flex-direction: column;
+        gap: 5px;
+        padding: 10px 0;
+    }
+    
+    .requisite-label {
+        min-width: auto;
+        margin-right: 0;
+        font-size: 14px;
+    }
+    
+    .requisite-value {
+        text-align: left;
+        font-size: 14px;
+    }
+    
+    .map-section {
+        padding: 20px;
+    }
+    
+    .map-placeholder {
+        height: 200px;
+    }
+    
+    .map-content i {
+        font-size: 36px;
+    }
+    
+    .map-content p {
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+    
+    .map-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    
+    /* Подвал для мобильных */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        text-align: center;
+    }
+    
+    .footer-section h3 {
+        font-size: 16px;
+    }
+    
+    .footer-section p {
+        font-size: 14px;
+    }
+    
+    .footer-bottom {
+        font-size: 12px;
+    }
+}
+
+/* Для очень маленьких экранов */
+@media (max-width: 480px) {
+    .page-header h1 {
+        font-size: 24px;
+    }
+    
+    .category-title {
+        font-size: 20px;
+    }
+    
+    .logo h1 {
+        font-size: 24px;
+    }
+    
+    .nav-main ul {
+        gap: 8px;
+    }
+    
+    .nav-main a {
+        font-size: 13px;
+    }
+    
+    .contact-buttons {
+        gap: 10px;
+    }
+    
+    .whatsapp-btn, .phone-btn {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+    
+    .table-row {
+        padding: 12px;
+    }
+    
+    .table-row > div {
+        font-size: 13px;
+    }
+    
+    .col-name {
+        font-size: 13px;
+    }
+}
+
+/* Горизонтальная ориентация на мобильных */
+@media (max-width: 768px) and (orientation: landscape) {
+    .header-top {
+        flex-direction: row;
+        gap: 20px;
+    }
+    
+    .nav-main ul {
+        gap: 15px;
+    }
+    
+    .page-header {
+        margin-bottom: 20px;
+    }
+}
+
+/* Улучшения для touch-устройств */
+@media (hover: none) and (pointer: coarse) {
+    .filter-btn, .whatsapp-btn, .phone-btn, .map-btn {
+        min-height: 44px;
+    }
+    
+    .nav-main a {
+        padding: 12px 8px;
+    }
+    
+    .table-row {
+        padding: 15px;
+    }
+}
+
+/* Поддержка темной темы на мобильных */
+@media (prefers-color-scheme: dark) and (max-width: 768px) {
+    body {
+        background-color: #1a1a1a;
+        color: #e0e0e0;
+    }
+    
+    .requisites-card, .contacts-card, .category-section, 
+    .advantage-card, .map-section {
+        background: #2d2d2d;
+        color: #e0e0e0;
+    }
+    
+    .table-row {
+        background: #2d2d2d;
+        border-color: #404040;
+    }
+    
+    .table-row > div {
+        border-color: #404040;
+        color: #e0e0e0;
+    }
+    
+    .table-row > div::before {
+        color: #b0b0b0;
+    }
+}

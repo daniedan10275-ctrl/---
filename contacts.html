@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - ООО "ВС-МАРКЕТ"</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1>ВС-МАРКЕТ</h1>
+                </div>
+                <nav class="nav-main">
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="catalog.html">Каталог товаров</a></li>
+                        <li><a href="about.html">О компании</a></li>
+                        <li><a href="contacts.html" class="active">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <div class="phone">
+                        <i class="fas fa-phone"></i>
+                        8-903-547-87-67 Виктор
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="main-content">
+        <div class="container">
+            <div class="page-header">
+                <h1>Контакты</h1>
+                <p>Свяжитесь с нами для оптовых заказов</p>
+            </div>
+
+            <div class="contacts-content">
+                <div class="contacts-grid">
+                    <!-- Контактная информация -->
+                    <div class="contacts-card">
+                        <h2><i class="fas fa-address-card"></i> Контактная информация</h2>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Телефон</h3>
+                                    <p>8-903-547-87-67</p>
+                                    <span class="contact-sub">Виктор</span>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-building"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Юридический адрес</h3>
+                                    <p>141253, Московская область, г.о. Пушкинский, дп Зеленоградский, ул Лесная, дом 3А</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-user-tie"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Генеральный директор</h3>
+                                    <p>Сафронов Виктор Александрович</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Кнопки связи -->
+                        <div class="contact-buttons">
+                            <a href="https://wa.me/79035478767?text=Здравствуйте!%20Я%20заинтересован%20в%20оптовой%20покупке%20товаров" class="whatsapp-btn" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                Написать в WhatsApp
+                            </a>
+                            <a href="tel:+79035478767" class="phone-btn">
+                                <i class="fas fa-phone"></i>
+                                Позвонить
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Реквизиты компании -->
+                    <div class="requisites-card">
+                        <h2><i class="fas fa-file-invoice"></i> Реквизиты компании</h2>
+                        <div class="requisites-list">
+                            <div class="requisite-item">
+                                <span class="requisite-label">Сокращенное наименование:</span>
+                                <span class="requisite-value">ООО "ВС-МАРКЕТ"</span>
+                            </div>
+                            <div class="requisite-item">
+                                <span class="requisite-label">ИНН:</span>
+                                <span class="requisite-value">5038193706</span>
+                            </div>
+                            <div class="requisite-item">
+                                <span class="requisite-label">КПП:</span>
+                                <span class="requisite-value">503801001</span>
+                            </div>
+                            <div class="requisite-item">
+                                <span class="requisite-label">ОГРН:</span>
+                                <span class="requisite-value">-</span>
+                            </div>
+                            <div class="requisite-item">
+                                <span class="requisite-label">Расчетный счет:</span>
+                                <span class="requisite-value">40702810502390007449</span>
+                            </div>
+                            <div class="requisite-item">
+                                <span class="requisite-label">Банк:</span>
+                                <span class="requisite-value">044525593 АО "АЛЬФА-БАНК"</span>
+                            </div>
+                            <div class="requisite-item">
+                                <span class="requisite-label">БИК:</span>
+                                <span class="requisite-value">044525593</span>
+                            </div>
+                            <div class="requisite-item">
+                                <span class="requisite-label">Корр. счет:</span>
+                                <span class="requisite-value">30101810200000000593</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карта -->
+                <div class="map-section">
+                    <h2><i class="fas fa-map-marked-alt"></i> Мы на карте</h2>
+                    <div class="map-placeholder">
+                        <div class="map-content">
+                            <i class="fas fa-map"></i>
+                            <p>Московская область, г.о. Пушкинский, дп Зеленоградский, ул Лесная, дом 3А</p>
+                            <button class="map-btn" onclick="openMap()">
+                                <i class="fas fa-external-link-alt"></i>
+                                Открыть в Яндекс.Картах
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ООО "ВС-МАРКЕТ"</h3>
+                    <p>Оптовая торговля упаковочными и хозяйственными товарами</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p>8-903-547-87-67 Виктор</p>
+                    <p>ИНН: 5038193706</p>
+                    <p>КПП: 503801001</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Адрес</h3>
+                    <p>141253, Московская область, г.о. Пушкинский, дп Зеленоградский, ул Лесная, дом 3А</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ООО "ВС-МАРКЕТ". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function openMap() {
+            const address = "Московская область, г.о. Пушкинский, дп Зеленоградский, ул Лесная, дом 3А";
+            const url = `https://yandex.ru/maps/?text=${encodeURIComponent(address)}`;
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
